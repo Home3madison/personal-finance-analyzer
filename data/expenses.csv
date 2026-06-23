@@ -1,0 +1,61 @@
+date,category,amount,payment_method,comment
+2026-06-01,Food,450,Cash,Lunch
+2026-06-01,Transport,80,Card,Bus
+2026-06-01,Entertainment,600,Card,Cinema
+2026-06-02,Food,700,Card,Groceries
+2026-06-02,Phone,600,Card,Mobile internet
+2026-06-02,Transport,100,Cash,Bus
+2026-06-03,Clothes,2500,Card,Shoes
+2026-06-03,Food,350,Cash,Coffee
+2026-06-03,Health,900,Card,Medicine
+2026-06-04,Food,550,Cash,Dinner
+2026-06-04,Transport,120,Cash,Taxi
+2026-06-04,Entertainment,800,Card,Cafe
+2026-06-05,Education,1500,Card,Course
+2026-06-05,Food,400,Cash,Lunch
+2026-06-05,Transport,80,Card,Bus
+2026-06-06,Food,1100,Card,Supermarket
+2026-06-06,Entertainment,900,Card,Game
+2026-06-06,Health,300,Card,Vitamins
+2026-06-07,Food,500,Cash,Dinner
+2026-06-07,Transport,100,Cash,Bus
+2026-06-07,Clothes,1800,Card,T-shirt
+2026-06-08,Food,750,Card,Groceries
+2026-06-08,Phone,650,Card,Mobile internet
+2026-06-08,Entertainment,500,Cash,Cafe
+2026-06-09,Food,420,Cash,Lunch
+2026-06-09,Transport,100,Cash,Bus
+2026-06-09,Health,1200,Card,Doctor
+2026-06-10,Food,600,Card,Groceries
+2026-06-10,Transport,120,Cash,Taxi
+2026-06-10,Entertainment,700,Card,Cinema
+2026-06-11,Food,480,Cash,Lunch
+2026-06-11,Education,900,Card,Book
+2026-06-11,Transport,80,Card,Bus
+2026-06-12,Food,950,Card,Supermarket
+2026-06-12,Clothes,2200,Card,Jacket
+2026-06-12,Entertainment,450,Cash,Cafe
+2026-06-13,Food,500,Cash,Dinner
+2026-06-13,Transport,100,Cash,Bus
+2026-06-13,Phone,600,Card,Mobile internet
+2026-06-14,Food,1300,Card,Groceries
+2026-06-14,Health,700,Card,Pharmacy
+2026-06-14,Entertainment,1000,Card,Restaurant
+2026-06-15,Food,450,Cash,Lunch
+2026-06-15,Transport,80,Card,Bus
+2026-06-15,Education,1200,Card,Online course
+2026-06-16,Food,800,Card,Groceries
+2026-06-16,Clothes,1600,Card,Jeans
+2026-06-16,Entertainment,600,Cash,Cafe
+2026-06-17,Food,520,Cash,Dinner
+2026-06-17,Transport,100,Cash,Bus
+2026-06-17,Health,400,Card,Vitamins
+2026-06-18,Food,900,Card,Supermarket
+2026-06-18,Phone,600,Card,Mobile internet
+2026-06-18,Entertainment,750,Card,Game
+2026-06-19,Food,430,Cash,Lunch
+2026-06-19,Transport,120,Cash,Taxi
+2026-06-19,Clothes,1900,Card,Sweater
+2026-06-20,Food,1000,Card,Groceries
+2026-06-20,Entertainment,900,Card,Cinema
+2026-06-20,Health,350,Card,Medicine
